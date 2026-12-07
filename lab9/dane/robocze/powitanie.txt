@@ -1,0 +1,2 @@
+Hello Bash
+Uczę się operacji na plikach

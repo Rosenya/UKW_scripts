@@ -1,0 +1,86 @@
+# Bash 2 - Tworzenie, kopiowanie i zapisywanie plików
+
+## Jak pracować
+
+Otwórz terminal Bash w folderze tego laboratorium. W Windows użyj Git Bash
+albo Ubuntu w WSL; w Linuxie możesz użyć zwykłego terminala Bash.
+Polecenia wykonuj w terminalu. Ten notebook zawiera materiały do czytania;
+nie wymaga jądra Bash ani uruchamiania komórek przez Python.
+Polecenia można też przepisać z pliku ZADANIA.txt.
+
+Ścieżki w zadaniach są względne wobec folderu danego laboratorium,
+chyba że zadanie wyraźnie prosi o zmianę katalogu. Nazwy ze spacjami
+ujmuj w cudzysłowy. Klawisz Tab uzupełnia nazwy, a strzałka w górę
+przywołuje poprzednie polecenie. Wyniki poleceń zapisuj w notatkach.
+
+Nawiązanie: Lab6 — odczyt, zapis, dopisywanie i kopiowanie plików.
+
+Cel: tworzyć własne katalogi i pliki oraz rozróżniać nadpisywanie i dopisywanie.
+
+## Przydatne polecenia
+
+- `mkdir robocze` — tworzy katalog.
+- `mkdir -p robocze/kopie` — tworzy także brakujące katalogi nadrzędne.
+- `touch robocze/pusty.txt` — tworzy pusty plik, jeżeli plik nie istnieje.
+- `echo "tekst"` — wyświetla tekst i przechodzi do nowej linii.
+- `printf 'jeden\ndwa\n'` — wyświetla tekst w dwóch liniach.
+- `> plik.txt` — przekierowuje wynik do pliku, nadpisując jego zawartość.
+- `>> plik.txt` — dopisuje wynik na końcu pliku.
+- `cp zrodlo.txt kopia.txt` — kopiuje plik.
+- `mv stara.txt nowa.txt` — zmienia nazwę lub przenosi plik.
+- `rm plik.txt` — usuwa wskazany plik.
+- `rmdir pusty_katalog` — usuwa pusty katalog.
+
+Wszystkie wyniki ćwiczeń zapisuj w robocze. Pliki wejściowe zostaw
+do dalszej pracy. Polecenie rm stosuj do wskazanego pliku próbnego.
+
+## Przykład
+
+```bash
+cat dane/cw1.txt
+head -n 1 dane/cw2.txt
+```
+
+Pliki cw1.txt i cw2.txt są kopiami danych z laboratorium Python Lab6.
+
+## Zadania
+
+### Zadanie 1
+
+Za pomocą cat odczytaj dane/cw1.txt i dane/cw2.txt. Który plik zawiera liczby, a który tekst?
+
+### Zadanie 2
+
+Utwórz katalog robocze, a w nim podkatalog kopie. Sprawdź ich zawartość poleceniem ls.
+
+### Zadanie 3
+
+Utwórz pusty plik robocze/proba.txt za pomocą touch. Wyświetl go poleceniem cat.
+
+### Zadanie 4
+
+Zapisz tekst Hello Bash do robocze/powitanie.txt, używając echo oraz >. Odczytaj plik.
+
+### Zadanie 5
+
+Dopisz drugą linię: Uczę się operacji na plikach. Użyj >> i ponownie odczytaj plik.
+
+### Zadanie 6
+
+Zapisz w robocze/trzy_linie.txt trzy linie: Anna, Jan, Ola. Użyj printf oraz >.
+
+### Zadanie 7
+
+Skopiuj dane/cw1.txt do robocze/kopie/liczby.txt. Sprawdź zawartość kopii.
+
+### Zadanie 8
+
+Zmień nazwę robocze/powitanie.txt na robocze/notatka.txt. Następnie przenieś notatka.txt do robocze/kopie.
+
+### Zadanie 9
+
+Zapisz tekst Nowa treść do robocze/trzy_linie.txt, używając >. Odczytaj wynik i opisz różnicę między > oraz >>.
+
+### Zadanie 10
+
+Usuń wyłącznie utworzony w zadaniu 3 plik robocze/proba.txt. Utwórz katalog robocze/pusty, usuń go za pomocą rmdir i sprawdź wynik poleceniem ls.
