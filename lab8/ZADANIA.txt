@@ -1,0 +1,97 @@
+# Bash 1 - Terminal i przeglądanie plików
+
+## Jak pracować
+
+Otwórz terminal Bash w folderze tego laboratorium. W Windows użyj Git Bash
+albo Ubuntu w WSL; w Linuxie możesz użyć zwykłego terminala Bash.
+Polecenia wykonuj w terminalu. Ten notebook zawiera materiały do czytania;
+nie wymaga jądra Bash ani uruchamiania komórek przez Python.
+Polecenia można też przepisać z pliku ZADANIA.txt.
+
+Ścieżki w zadaniach są względne wobec folderu danego laboratorium,
+chyba że zadanie wyraźnie prosi o zmianę katalogu. Nazwy ze spacjami
+ujmuj w cudzysłowy. Klawisz Tab uzupełnia nazwy, a strzałka w górę
+przywołuje poprzednie polecenie. Wyniki poleceń zapisuj w notatkach.
+
+Nawiązanie: Lab1 — wstęp do języków skryptowych, Lab6 — ścieżki i odczyt plików.
+
+Cel: sprawdzić, gdzie jesteśmy, przechodzić między katalogami i czytać pliki.
+
+## Przydatne polecenia
+
+- `pwd` — wyświetla ścieżkę bieżącego katalogu.
+- `ls` — wyświetla jego zawartość.
+- `ls -l` — pokazuje szczegóły plików, np. rozmiar i uprawnienia.
+- `ls -a` — pokazuje także pliki ukryte, których nazwa zaczyna się kropką.
+- `cd dane` — przechodzi do katalogu dane.
+- `cd ..` — przechodzi do katalogu nadrzędnego.
+- `cd -` — wraca do poprzednio odwiedzonego katalogu.
+- `cat plik.txt` — wyświetla całą zawartość pliku.
+- `head -n 2 plik.txt` — pokazuje dwie pierwsze linie.
+- `tail -n 2 plik.txt` — pokazuje dwie ostatnie linie.
+
+Ścieżka względna wskazuje miejsce względem bieżącego katalogu.
+Ścieżka bezwzględna w Bashu zaczyna się od `/`.
+
+## Przykład
+
+```bash
+pwd
+ls -l
+cat dane/powitanie.txt
+```
+
+## Pliki do ćwiczeń
+
+```text
+dane/
+  powitanie.txt
+  imiona.txt
+  archiwum/
+    stary_plan.txt
+materialy dodatkowe/
+  plan zajec.txt
+.wskazowka.txt
+```
+
+## Zadania
+
+### Zadanie 1
+
+Wyświetl bieżącą ścieżkę poleceniem pwd. Zapisz ją w notatkach.
+
+### Zadanie 2
+
+Wyświetl zawartość folderu Bash1, a następnie wyświetl ją ze szczegółami.
+
+### Zadanie 3
+
+Wyświetl również pliki ukryte. Odczytaj plik .wskazowka.txt za pomocą cat.
+
+### Zadanie 4
+
+Przejdź do katalogu dane. Sprawdź ścieżkę i wyświetl listę plików.
+
+### Zadanie 5
+
+Będąc w katalogu dane, wyświetl zawartość pliku powitanie.txt.
+
+### Zadanie 6
+
+Nadal będąc w dane, wyświetl dwie pierwsze i dwie ostatnie linie pliku imiona.txt.
+
+### Zadanie 7
+
+Przejdź z dane do archiwum i odczytaj stary_plan.txt. Następnie wróć o dwa poziomy do Bash1.
+
+### Zadanie 8
+
+Z katalogu Bash1 przejdź do katalogu materialy dodatkowe. Odczytaj plan zajec.txt. Użyj cudzysłowów.
+
+### Zadanie 9
+
+Wróć do Bash1 za pomocą cd -. Bez zmiany katalogu odczytaj dane/archiwum/stary_plan.txt.
+
+### Zadanie 10
+
+Przejdź z Bash1 do katalogu nadrzędnego SJP i wyświetl jego zawartość. Wróć do Bash1, korzystając ze ścieżki bezwzględnej zapisanej w zadaniu 1. Ujmij całą ścieżkę w cudzysłowy.

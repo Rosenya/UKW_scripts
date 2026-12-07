@@ -1,0 +1,3 @@
+Stary plan zajęć
+1. Wstęp do Pythona
+2. Operacje na plikach

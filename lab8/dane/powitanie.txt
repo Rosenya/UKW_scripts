@@ -1,0 +1,2 @@
+Witaj na zajęciach z Basha!
+Dzisiaj poznajemy terminal i katalogi.

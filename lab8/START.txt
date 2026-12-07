@@ -1,0 +1,29 @@
+LABORATORIA BASH — INSTRUKCJA STARTOWA
+
+Kolejność pracy:
+Bash1 — pwd, ls, cd, cat, head, tail i ścieżki.
+Bash2 — mkdir, touch, echo, printf, cp, mv, rm, rmdir, > i >>.
+Bash3 — grep: wyszukiwanie, filtrowanie i pliki w podkatalogach.
+Bash4 — potoki, wc, sort, uniq, cut i proste dane CSV.
+Bash5 — skrypty, zmienne, read, obliczenia oraz if/elif/else.
+Bash6 — pętle for/while i proste funkcje.
+
+Każdy folder zawiera 10 zadań, wprowadzenie, przykłady oraz dane.
+Materiał można czytać w notebooku .ipynb w VS Code albo w ZADANIA.txt.
+Polecenia wykonuj w terminalu Bash. Notebooki zawierają tylko tekst
+i przykłady; nie wymagają instalacji jądra Bash dla Jupytera.
+
+Windows: otwórz Git Bash w folderze SJP (np. poleceniem Git Bash Here),
+a następnie wpisz cd Bash1. W VS Code możesz wybrać profil terminala Git Bash.
+Alternatywa: w Ubuntu w WSL przejdź do tego katalogu poleceniem:
+cd '/mnt/c/Users/Admin/Desktop/UKW ZAJĘCIA/26Z/SJP'
+cd Bash1
+Linux: otwórz terminal Bash w katalogu projektu i wpisz cd Bash1.
+
+Przed kolejnym laboratorium wróć do SJP poleceniem cd ..,
+a następnie wejdź do odpowiedniego folderu, np. cd Bash2.
+Po ćwiczeniach zmieniających katalog sprawdź swoje położenie przez pwd.
+
+Zadania łączą podstawy terminala z tematami z laboratoriów Python:
+tekstem, listami liczb, studentami, warunkami, pętlami i funkcjami.
+Oryginalne foldery Lab1–Lab12 służą jako materiał źródłowy.

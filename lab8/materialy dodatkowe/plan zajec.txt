@@ -1,0 +1,3 @@
+1. Poruszanie się po katalogach
+2. Czytanie plików
+3. Wyszukiwanie tekstu

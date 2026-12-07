@@ -1,0 +1,1 @@
+Pliki ukryte w Bashu mają nazwy zaczynające się kropką.
