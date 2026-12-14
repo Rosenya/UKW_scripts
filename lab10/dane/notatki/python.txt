@@ -1,0 +1,3 @@
+Python: zmienne, listy i petle for.
+Funkcje definiujemy slowem def.
+Plik otwieramy funkcja open.

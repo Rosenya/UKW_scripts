@@ -1,0 +1,8 @@
+2026-03-02 08:15 INFO Uruchomiono program
+2026-03-02 08:16 INFO Wczytano plik dane.txt
+2026-03-02 08:17 WARNING Brak pliku konfiguracji
+2026-03-02 08:20 ERROR Nie mozna otworzyc pliku wyniki.csv
+2026-03-02 08:21 INFO Ponowna proba zapisu
+2026-03-02 08:22 error Przekroczono limit czasu
+2026-03-02 08:24 WARNING Pusta lista liczb
+2026-03-02 08:25 INFO Zakonczono program

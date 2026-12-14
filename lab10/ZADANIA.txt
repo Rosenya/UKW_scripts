@@ -1,0 +1,96 @@
+# Bash 3 - Wyszukiwanie tekstu poleceniem grep
+
+## Jak pracować
+
+Otwórz terminal Bash w folderze tego laboratorium. W Windows użyj Git Bash
+albo Ubuntu w WSL; w Linuxie możesz użyć zwykłego terminala Bash.
+Polecenia wykonuj w terminalu. Ten notebook zawiera materiały do czytania;
+nie wymaga jądra Bash ani uruchamiania komórek przez Python.
+Polecenia można też przepisać z pliku ZADANIA.txt.
+
+Ścieżki w zadaniach są względne wobec folderu danego laboratorium,
+chyba że zadanie wyraźnie prosi o zmianę katalogu. Nazwy ze spacjami
+ujmuj w cudzysłowy. Klawisz Tab uzupełnia nazwy, a strzałka w górę
+przywołuje poprzednie polecenie. Wyniki poleceń zapisuj w notatkach.
+
+Nawiązanie: Lab6 — odczyt plików i przetwarzanie tekstu linia po linii.
+
+Cel: wyszukiwać linie zawierające wzorzec, filtrować wyniki i przeszukiwać podkatalogi.
+
+## Przydatne polecenia
+
+- `grep slowo plik.txt` — wyświetla linie pliku zawierające podany tekst.
+- `grep -i slowo plik.txt` — ignoruje wielkość liter.
+- `grep -n slowo plik.txt` — dopisuje numery znalezionych linii.
+- `grep -c slowo plik.txt` — wyświetla tylko liczbę pasujących linii.
+- `grep -v slowo plik.txt` — wyświetla linie, które NIE zawierają tekstu.
+- `grep -w slowo plik.txt` — dopasowuje tylko całe słowa.
+- `grep '^A' plik.txt` — linie zaczynające się od A.
+- `grep '5$' plik.txt` — linie kończące się cyfrą 5.
+- `grep -r slowo katalog` — przeszukuje katalog razem z podkatalogami.
+- `grep -l slowo pliki` — wyświetla tylko nazwy plików z dopasowaniem.
+
+Wzorzec zawierający spacje lub znaki specjalne (`^`, `$`, `.`) ujmuj
+w apostrofy. Kropka we wzorcu oznacza dowolny znak; aby szukać
+dosłownej kropki, poprzedź ją ukośnikiem: `'\.5$'`.
+Opcje można łączyć, np. `grep -in error dane/log.txt`.
+
+## Przykład
+
+```bash
+cat dane/studenci.txt
+grep Fizyka dane/studenci.txt
+grep -c INFO dane/log.txt
+```
+
+## Pliki do ćwiczeń
+
+```text
+dane/
+  studenci.txt
+  log.txt
+  slowa.txt
+  notatki/
+    python.txt
+    bash.txt
+    archiwum/
+      stare.txt
+```
+
+## Zadania
+
+### Zadanie 1
+
+Odczytaj dane/studenci.txt za pomocą cat. Następnie wyświetl tylko studentów kierunku Informatyka. Ilu ich jest?
+
+### Zadanie 2
+
+Wyszukaj w dane/log.txt linie zawierające ERROR. Powtórz wyszukiwanie z opcją -i. Dlaczego wynik się różni?
+
+### Zadanie 3
+
+Wyświetl wszystkie linie z WARNING w dane/log.txt razem z numerami linii.
+
+### Zadanie 4
+
+Policz za pomocą grep -c, ilu studentów studiuje Matematykę, a ile wpisów INFO znajduje się w dane/log.txt.
+
+### Zadanie 5
+
+Wyświetl wszystkie linie dane/log.txt, które nie zawierają INFO. Ile jest takich linii? Sprawdź, łącząc opcje -v i -c.
+
+### Zadanie 6
+
+Porównaj wyniki poleceń grep kot, grep -w kot oraz grep -iw kot dla pliku dane/slowa.txt. Opisz, które linie zostały znalezione w każdym przypadku.
+
+### Zadanie 7
+
+W dane/studenci.txt znajdź studentów, których linia zaczyna się od litery A, a następnie studentów z oceną kończącą się na .5. Użyj ^ oraz $.
+
+### Zadanie 8
+
+Wyszukaj słowo Plik we wszystkich plikach katalogu dane/notatki, łącznie z podkatalogami. Z których plików pochodzą wyniki?
+
+### Zadanie 9
+
+Wyświetl tylko nazwy plików w dane/notatki, które zawierają słowo for. Następnie wyświetl nazwy plików zawierających fragment petl bez względu na wielkość liter.
