@@ -1,0 +1,3 @@
+Bash pozwala laczyc polecenia w potoki.
+Wynik jednego polecenia staje sie wejsciem kolejnego.
+Dzieki temu proste narzedzia tworza razem mocne rozwiazania.
